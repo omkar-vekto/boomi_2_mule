@@ -1,0 +1,77 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pyre/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+\.env/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
+# Build and packaging artifacts
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Generated migration outputs and local state
+output/
+out/
+boomi_mule_output/
+.boomi_mule_state/
+boomi_mule_jobs/
+*.zip
+*.log
+logs/
+
+# API/UI runtime files
+.streamlit/secrets.toml
+uploads/
+downloads/
+tmp/
+temp/
+
+# IDE and OS noise
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node/frontend artifacts, if added later
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Keep Cursor project rules/settings if intentionally added,
+# but ignore local Cursor runtime/cache folders.
+.cursor/cache/
+.cursor/logs/

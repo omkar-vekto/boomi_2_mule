@@ -1,0 +1,330 @@
+{
+  "version": "1.0",
+  "source": "boomi",
+  "description": "Dell Boomi shape palette → Mule 4 (adapted from Tibco BW5/BW6 connector-mapping registry)",
+  "shapes": {
+    "connector.http.client": {
+      "ir_step_type": "call",
+      "ir_protocol": "http",
+      "mule_component": "http:request",
+      "connector_type": "HTTP",
+      "complexity_weight": 2,
+      "requires_ai": false,
+      "manual_flag": false
+    },
+    "connector.http.server": {
+      "ir_step_type": "receive",
+      "ir_protocol": "http",
+      "mule_component": "http:listener",
+      "connector_type": "HTTP",
+      "complexity_weight": 1,
+      "requires_ai": false
+    },
+    "connector.database.query": {
+      "ir_step_type": "call",
+      "ir_protocol": "jdbc",
+      "mule_component": "db:select",
+      "connector_type": "DB",
+      "complexity_weight": 2
+    },
+    "connector.database.execute": {
+      "ir_step_type": "call",
+      "ir_protocol": "jdbc",
+      "mule_component": "db:update",
+      "connector_type": "DB",
+      "complexity_weight": 2
+    },
+    "connector.database.storedproc": {
+      "ir_step_type": "call",
+      "ir_protocol": "jdbc",
+      "mule_component": "db:stored-procedure",
+      "connector_type": "DB",
+      "complexity_weight": 3
+    },
+    "connector.jms.send": {
+      "ir_step_type": "call",
+      "ir_protocol": "jms",
+      "mule_component": "jms:publish",
+      "connector_type": "JMS",
+      "complexity_weight": 2
+    },
+    "connector.jms.receive": {
+      "ir_step_type": "receive",
+      "ir_protocol": "jms",
+      "mule_component": "jms:listener",
+      "connector_type": "JMS",
+      "complexity_weight": 1
+    },
+    "connector.ftp.get": {
+      "ir_step_type": "call",
+      "ir_protocol": "ftp",
+      "mule_component": "ftp:read",
+      "connector_type": "FTP",
+      "complexity_weight": 2
+    },
+    "connector.ftp.send": {
+      "ir_step_type": "call",
+      "ir_protocol": "ftp",
+      "mule_component": "ftp:write",
+      "connector_type": "FTP",
+      "complexity_weight": 2
+    },
+    "connector.sftp.get": {
+      "ir_step_type": "call",
+      "ir_protocol": "sftp",
+      "mule_component": "sftp:read",
+      "connector_type": "SFTP",
+      "complexity_weight": 2
+    },
+    "connector.sftp.send": {
+      "ir_step_type": "call",
+      "ir_protocol": "sftp",
+      "mule_component": "sftp:write",
+      "connector_type": "SFTP",
+      "complexity_weight": 2
+    },
+    "connector.disk.get": {
+      "ir_step_type": "receive",
+      "ir_protocol": "file",
+      "mule_component": "file:read",
+      "connector_type": "FILE",
+      "complexity_weight": 1
+    },
+    "connector.disk.send": {
+      "ir_step_type": "call",
+      "ir_protocol": "file",
+      "mule_component": "file:write",
+      "connector_type": "FILE",
+      "complexity_weight": 1
+    },
+    "connector.soap.client": {
+      "ir_step_type": "call",
+      "ir_protocol": "soap",
+      "mule_component": "wsc:consume",
+      "connector_type": "WSC",
+      "complexity_weight": 3,
+      "requires_ai": true,
+      "notes": "SOAP client — WSDL mapping may need LLM"
+    },
+    "connector.soap.server": {
+      "ir_step_type": "receive",
+      "ir_protocol": "soap",
+      "mule_component": "http:listener",
+      "connector_type": "SOAPKIT-MODULE",
+      "complexity_weight": 2,
+      "requires_ai": true
+    },
+    "connector.atom.queue": {
+      "ir_step_type": "call",
+      "ir_protocol": "jms",
+      "mule_component": "anypoint-mq:publish",
+      "connector_type": "ANYPOINT-MQ",
+      "complexity_weight": 2,
+      "notes": "Boomi Atom Queue → Anypoint MQ"
+    },
+    "connector.amazonsqs": {
+      "ir_step_type": "call",
+      "ir_protocol": "jms",
+      "mule_component": "anypoint-mq:publish",
+      "connector_type": "ANYPOINT-MQ",
+      "complexity_weight": 2
+    },
+    "connector.azureservicebus": {
+      "ir_step_type": "call",
+      "ir_protocol": "jms",
+      "mule_component": "jms:publish",
+      "connector_type": "JMS",
+      "complexity_weight": 2
+    },
+    "connector.salesforce": {
+      "ir_step_type": "call",
+      "ir_protocol": "http",
+      "mule_component": "salesforce:query",
+      "connector_type": "SALESFORCE",
+      "complexity_weight": 3,
+      "requires_ai": true
+    },
+    "connector.sap": {
+      "ir_step_type": "call",
+      "ir_protocol": "http",
+      "mule_component": "sap:function",
+      "connector_type": "SAP",
+      "complexity_weight": 4,
+      "requires_ai": true,
+      "manual_flag": true
+    },
+    "connector.mail.imap": {
+      "ir_step_type": "receive",
+      "ir_protocol": "http",
+      "mule_component": "email:list",
+      "connector_type": "EMAIL",
+      "complexity_weight": 2,
+      "requires_ai": true
+    },
+    "connector.mail.smtp": {
+      "ir_step_type": "call",
+      "ir_protocol": "http",
+      "mule_component": "email:send",
+      "connector_type": "EMAIL",
+      "complexity_weight": 2,
+      "requires_ai": true
+    },
+    "map": {
+      "ir_step_type": "transform",
+      "mule_component": "ee:transform",
+      "complexity_weight": 3,
+      "requires_ai": true,
+      "notes": "Boomi map → DataWeave"
+    },
+    "map.groovy": {
+      "ir_step_type": "transform",
+      "mule_component": "ee:transform",
+      "complexity_weight": 4,
+      "requires_ai": true
+    },
+    "map.javascript": {
+      "ir_step_type": "transform",
+      "mule_component": "ee:transform",
+      "complexity_weight": 4,
+      "requires_ai": true
+    },
+    "map.xslt": {
+      "ir_step_type": "transform",
+      "mule_component": "ee:transform",
+      "complexity_weight": 3,
+      "requires_ai": true
+    },
+    "message": {
+      "ir_step_type": "transform",
+      "mule_component": "ee:transform",
+      "complexity_weight": 1
+    },
+    "decision": {
+      "ir_step_type": "decision",
+      "mule_component": "choice",
+      "complexity_weight": 2
+    },
+    "branch": {
+      "ir_step_type": "parallel",
+      "mule_component": "scatter-gather",
+      "complexity_weight": 2
+    },
+    "route": {
+      "ir_step_type": "decision",
+      "mule_component": "choice",
+      "complexity_weight": 2
+    },
+    "try_catch": {
+      "ir_step_type": "catch",
+      "mule_component": "try",
+      "complexity_weight": 2
+    },
+    "exception": {
+      "ir_step_type": "catch",
+      "mule_component": "on-error-propagate",
+      "complexity_weight": 1
+    },
+    "stop": {
+      "ir_step_type": "reply",
+      "mule_component": "flow-ref",
+      "complexity_weight": 1
+    },
+    "return_documents": {
+      "ir_step_type": "reply",
+      "mule_component": "ee:transform",
+      "complexity_weight": 1
+    },
+    "flow_control.for_each": {
+      "ir_step_type": "loop",
+      "mule_component": "foreach",
+      "complexity_weight": 2
+    },
+    "foreach": {
+      "ir_step_type": "loop",
+      "mule_component": "foreach",
+      "complexity_weight": 2
+    },
+    "subprocess_call": {
+      "ir_step_type": "call",
+      "mule_component": "flow-ref",
+      "complexity_weight": 2
+    },
+    "process_call": {
+      "ir_step_type": "call",
+      "mule_component": "flow-ref",
+      "complexity_weight": 2
+    },
+    "flow_ref": {
+      "ir_step_type": "call",
+      "mule_component": "flow-ref",
+      "complexity_weight": 1
+    },
+    "start.schedule": {
+      "ir_step_type": "receive",
+      "ir_protocol": "timer",
+      "mule_component": "scheduler",
+      "complexity_weight": 1
+    },
+    "start.connector": {
+      "ir_step_type": "receive",
+      "mule_component": "http:listener",
+      "connector_type": "HTTP",
+      "complexity_weight": 1
+    },
+    "set_variable": {
+      "ir_step_type": "transform",
+      "mule_component": "set-variable",
+      "complexity_weight": 1
+    },
+    "set_properties": {
+      "ir_step_type": "transform",
+      "mule_component": "set-variable",
+      "complexity_weight": 1
+    },
+    "logger": {
+      "ir_step_type": "transform",
+      "mule_component": "logger",
+      "complexity_weight": 1
+    },
+    "notify": {
+      "ir_step_type": "call",
+      "mule_component": "logger",
+      "complexity_weight": 1
+    },
+    "connector": {
+      "ir_step_type": "call",
+      "ir_protocol": "http",
+      "mule_component": "http:request",
+      "connector_type": "HTTP",
+      "complexity_weight": 2
+    },
+    "trading_partner": {
+      "ir_step_type": "call",
+      "mule_component": "logger",
+      "complexity_weight": 5,
+      "requires_ai": true,
+      "manual_flag": true
+    },
+    "connector.ediX12": {
+      "ir_step_type": "call",
+      "mule_component": "ee:transform",
+      "complexity_weight": 5,
+      "requires_ai": true,
+      "manual_flag": true
+    },
+    "connector.ediFlatFile": {
+      "ir_step_type": "transform",
+      "complexity_weight": 4,
+      "requires_ai": true,
+      "manual_flag": true
+    },
+    "connector.as2": {
+      "ir_step_type": "call",
+      "mule_component": "http:request",
+      "connector_type": "HTTP",
+      "complexity_weight": 4,
+      "requires_ai": true,
+      "manual_flag": true
+    }
+  }
+}

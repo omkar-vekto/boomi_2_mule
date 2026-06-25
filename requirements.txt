@@ -1,0 +1,25 @@
+# ── Core framework ────────────────────────────────────────────────────────────
+pydantic>=2.0
+pyyaml>=6.0
+jinja2>=3.1
+
+# ── Web server (backend) ──────────────────────────────────────────────────────
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-dotenv>=1.0
+python-multipart>=0.0.9
+
+# ── Web UI (client) ───────────────────────────────────────────────────────────
+streamlit>=1.35
+requests>=2.31
+
+# ── LLM provider (Gemini only — Generator + Fixer) ───────────────────────────
+google-genai>=1.0            # Gemini Flash / Pro via GOOGLE_API_KEY
+# vertexai>=1.49             # Google Vertex AI optional
+
+# ── Stage 5 orchestration (LangGraph) ─────────────────────────────────────────
+langgraph>=0.2.60
+langgraph-checkpoint>=2.0.0
+
+# ── Optional performance ──────────────────────────────────────────────────────
+# lxml>=5.0                  # Faster XML for very large Boomi exports

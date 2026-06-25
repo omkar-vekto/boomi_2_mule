@@ -1,0 +1,203 @@
+{
+  "muleRuntimeVersion": "4.9.0",
+  "connectors": [
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-http-connector",
+      "version": "1.11.0",
+      "connectorType": "HTTP"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-sockets-connector",
+      "version": "1.2.7",
+      "connectorType": "SOCKETS"
+    },
+    {
+      "groupId": "com.mulesoft.modules",
+      "artifactId": "mule-secure-configuration-property-module",
+      "version": "1.3.0",
+      "connectorType": "SECURE-CONFIGURATION-PROPERTY-MODULE"
+    },
+    {
+      "groupId": "org.mule.modules",
+      "artifactId": "mule-apikit-module",
+      "version": "1.11.7",
+      "connectorType": "APIKIT-MODULE"
+    },
+    {
+      "groupId": "org.mule.modules",
+      "artifactId": "thru-transport-connector",
+      "version": "2.1.0",
+      "connectorType": "THRU-TRANSPORT"
+    },
+    {
+      "groupId": "com.mulesoft.munit",
+      "artifactId": "munit-runner",
+      "version": "3.4.0",
+      "connectorType": "MUNIT-RUNNER"
+    },
+    {
+      "groupId": "com.mulesoft.munit",
+      "artifactId": "munit-tools",
+      "version": "3.4.0",
+      "connectorType": "MUNIT-TOOLS"
+    },
+    {
+      "groupId": "org.mule.weave",
+      "artifactId": "assertions",
+      "version": "1.2.1",
+      "connectorType": "ASSERTIONS"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-sftp-connector",
+      "version": "2.4.1",
+      "connectorType": "SFTP"
+    },
+    {
+      "groupId": "com.sap.conn.idoc",
+      "artifactId": "com.sap.conn.idoc.sapidoc3",
+      "version": "3.1.4",
+      "connectorType": "COM.SAP.CONN.IDOC.SAPIDOC3"
+    },
+    {
+      "groupId": "com.sap.conn.jco",
+      "artifactId": "com.sap.conn.jco.sapjco3",
+      "version": "3.1.4",
+      "connectorType": "COM.SAP.CONN.JCO.SAPJCO3"
+    },
+    {
+      "groupId": "com.sap.conn.jco",
+      "artifactId": "dylibsapjco3",
+      "version": "3.1.4",
+      "connectorType": "DYLIBSAPJCO3"
+    },
+    {
+      "groupId": "com.mulesoft.connectors",
+      "artifactId": "mule-sap-connector",
+      "version": "5.9.13",
+      "connectorType": "SAP"
+    },
+    {
+      "groupId": "com.mulesoft.connectors",
+      "artifactId": "anypoint-mq-connector",
+      "version": "4.0.13",
+      "connectorType": "ANYPOINT-MQ"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-db-connector",
+      "version": "1.14.13",
+      "connectorType": "DB"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-file-connector",
+      "version": "1.5.2",
+      "connectorType": "FILE"
+    },
+    {
+      "groupId": "com.microsoft.sqlserver",
+      "artifactId": "mssql-jdbc",
+      "version": "7.0.0.jre8",
+      "connectorType": "MSSQL-JDBC"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-objectstore-connector",
+      "version": "1.2.5",
+      "connectorType": "OBJECTSTORE"
+    },
+    {
+      "groupId": "org.apache.commons",
+      "artifactId": "commons-lang3",
+      "version": "3.9",
+      "connectorType": "COMMONS-LANG3"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-email-connector",
+      "version": "1.7.4",
+      "connectorType": "EMAIL"
+    },
+    {
+      "groupId": "com.oracle.database.jdbc",
+      "artifactId": "ojdbc11",
+      "version": "23.9.0.25.07",
+      "connectorType": "OJDBC11"
+    },
+    {
+      "groupId": "com.fasterxml.jackson.datatype",
+      "artifactId": "jackson-datatype-jdk8",
+      "version": "2.15.2",
+      "connectorType": "JACKSON-DATATYPE-JDK8"
+    },
+    {
+      "groupId": "org.mule.modules",
+      "artifactId": "mule-soapkit-module",
+      "version": "1.6.0",
+      "connectorType": "SOAPKIT-MODULE"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-ftp-connector",
+      "version": "2.0.0",
+      "connectorType": "FTP"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-jms-connector",
+      "version": "1.9.7",
+      "connectorType": "JMS"
+    },
+    {
+      "groupId": "org.mule.module",
+      "artifactId": "mule-java-module",
+      "version": "1.2.13",
+      "connectorType": "JAVA-MODULE"
+    },
+    {
+      "groupId": "org.mule.modules",
+      "artifactId": "mule-oauth-module",
+      "version": "1.6.0",
+      "connectorType": "OAUTH-MODULE"
+    },
+    {
+      "groupId": "com.mulesoft.connectors",
+      "artifactId": "mule-salesforce-connector",
+      "version": "10.22.5",
+      "connectorType": "SALESFORCE"
+    },
+    {
+      "groupId": "org.mule.modules",
+      "artifactId": "mule-tracing-module",
+      "version": "1.2.0",
+      "connectorType": "TRACING-MODULE"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-vm-connector",
+      "version": "2.0.1",
+      "connectorType": "VM"
+    },
+    {
+      "groupId": "org.mule.modules",
+      "artifactId": "mule-validation-module",
+      "version": "2.0.6",
+      "connectorType": "VALIDATION-MODULE"
+    },
+    {
+      "groupId": "org.mule.connectors",
+      "artifactId": "mule-wsc-connector",
+      "version": "1.10.3",
+      "connectorType": "WSC"
+    },
+    {
+      "groupId": "org.mule.modules",
+      "artifactId": "mule-xml-module",
+      "version": "1.4.2",
+      "connectorType": "XML-MODULE"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "version": "2.0.0",
+  "boomi_mule": {
+    "output_root": "boomi_mule_output",
+    "state_dir": ".boomi_mule_state",
+    "max_parallel_workers": 4,
+    "max_fix_attempts": 3
+  },
+  "workflow": {
+    "engine": "langgraph",
+    "checkpointing": true,
+    "checkpoint_backend": "memory",
+    "checkpoint_path": null,
+    "interrupt_before_fix": false,
+    "max_graph_steps": 500,
+    "trace_nodes": true
+  },
+  "plugins": {
+    "sources": ["boomi"],
+    "targets": ["mulesoft"],
+    "enabled_framework_packs": [
+      "logging-log4j2",
+      "error-global-handler",
+      "observability-splunk"
+    ]
+  },
+  "governance": {
+    "phases": [
+      "analysis",
+      "design",
+      "mapping",
+      "contract",
+      "develop",
+      "test",
+      "deploy"
+    ],
+    "emit_html": true,
+    "emit_json": true
+  },
+  "complexity": {
+    "ai_threshold": 5,
+    "high_risk_threshold": 7,
+    "simple_dw_max_fields": 15
+  },
+  "mulesoft": {
+    "runtime_version": "4.9",
+    "api_led": true,
+    "min_mule_version": "4.9.0"
+  }
+}
